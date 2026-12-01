@@ -3,6 +3,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import PlaceholderImage from "../PlaceholderImage";
 import Hero from "./Hero.jsx";
+import OfferSection from '../Home/OfferSection';
 import "./Home.css";
 
 function Home() {
@@ -16,99 +17,8 @@ function Home() {
     <div className="home">
       {/* Hero Section */}
       <Hero />
-      {/* Content Section */}
-      <section className="content">
-        {/* FIRST CONTENT ITEM */}
-        <div className="content-item">
-          <div className="image-container">
-            <img
-              src="https://i.ibb.co/CXjCJvd/IMG-1731-Original.jpg"
-              alt="Learn More"
-              onError={handleImageError}
-            />
-            <PlaceholderImage alt="Learn More" style={{ display: "none" }} />
-          </div>
-          <div className="content-text">
-            <h2>
-              Learn more about
-              <span className="highlight"> Software Development</span>,
-              <span className="highlight"> Tech Talks</span>, and much more.
-            </h2>
-            <p>
-              Hosted weekly during the academic quarter, join us for
-              <span className="highlight"> engaging workshops </span>
-              to level up your skills, network with others, and grow as a
-              <span className="highlight"> tech innovator</span>.
-            </p>
-            <Link to="/events" className="text-button">
-              Explore our events
-            </Link>
-          </div>
-        </div>
-
-        {/* SECOND CONTENT ITEM */}
-        <div className="content-item reverse">
-          <div className="content-text">
-            <h2>
-              Listen to our
-              <span className="highlight">
-                {" "}
-                professional software engineers{" "}
-              </span>
-              working at top companies.
-            </h2>
-            <p>
-              Get exclusive insights into their work, gain
-              <span className="highlight"> mentorship</span>, and explore
-              <span className="highlight"> industry best practices </span>
-              at our interactive speaker events.
-            </p>
-            <Link to="/events" className="text-button">
-              Join our next tech talk
-            </Link>
-          </div>
-          <div className="image-container">
-            <img
-              src="https://i.ibb.co/23PG6VCj/IMG-2383.jpg"
-              alt="Professional Engineers"
-              onError={handleImageError}
-            />
-            <PlaceholderImage
-              alt="Professional Engineers"
-              style={{ display: "none" }}
-            />
-          </div>
-        </div>
-
-        {/* THIRD CONTENT ITEM */}
-        <div className="content-item">
-          <div className="image-container">
-            <img
-              src="https://i.ibb.co/bM30Rp3X/booth.jpg"
-              alt="Get Involved"
-              onError={handleImageError}
-            />
-            <PlaceholderImage alt="Get Involved" style={{ display: "none" }} />
-          </div>
-          <div className="content-text">
-            <h2>
-              Get involved with our <span className="highlight">Tech Talk</span>{" "}
-              events,
-              <span className="highlight"> internship opportunities</span>, and
-              conventions.
-            </h2>
-            <p>
-              Take advantage of
-              <span className="highlight"> exclusive opportunities </span>
-              to grow your career and build meaningful connections within the
-              tech industry.
-            </p>
-            <Link to="/resources" className="text-button">
-              Access our resources
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* Offer Section */}
+      <OfferSection />
 
       {/* Our Mission Section */}
       <OurMission />
