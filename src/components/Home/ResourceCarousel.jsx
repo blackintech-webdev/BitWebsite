@@ -28,7 +28,7 @@ const imageSizeSx = {
 };
 
 // Figma text block; fixed so every card matches (long fallback descriptions scroll inside it)
-const TEXT_BLOCK_HEIGHT = "81px";
+const TEXT_BLOCK_HEIGHT = "100px";
 
 // Shown when `items` is empty
 const PLACEHOLDER_ITEMS = Array.from({ length: 4 }, (_, i) => ({

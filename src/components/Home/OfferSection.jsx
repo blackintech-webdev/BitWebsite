@@ -15,10 +15,10 @@ const DEFAULT_TABS = [
     description:
       "Hosted during the academic quarter, join us for engaging workshops to level up your skills, network with others, and grow as a tech innovator.",
     items: [
-      { id: "workshops-1", shortTitle: "Build a Website Workshop", caption: "Polish your resume with feedback from industry professionals.", image: "/images/offer/workshops-1.jpg" },
-      { id: "workshops-2", shortTitle: "LinkedIn Workshop", caption: "Practice coding interviews in a supportive, hands-on setting.", image: "/images/offer/workshops-2.jpg" },
-      { id: "workshops-3", shortTitle: "Resume Building", caption: "Build and deploy your first website from scratch.", image: "/images/offer/workshops-3.jpg" },
-      { id: "workshops-4", shortTitle: "Intro to Machine Learning", caption: "Create a profile that stands out to recruiters.", image: "/images/offer/workshops-4.jpg" },
+      { id: "workshops-1", shortTitle: "Build a Website Workshop", caption: "Learn to build a website from scratch.", image: "/images/offer/workshops-1.jpg" },
+      { id: "workshops-2", shortTitle: "LinkedIn Workshop", caption: "Optimize your LinkedIn profile for better visibility.", image: "/images/offer/workshops-2.jpg" },
+      { id: "workshops-3", shortTitle: "Resume Building", caption: "Create a compelling resume that stands out.", image: "/images/offer/workshops-3.jpg" },
+      { id: "workshops-4", shortTitle: "Intro to Machine Learning", caption: "Understand the fundamentals of machine learning.", image: "/images/offer/workshops-4.jpg" },
     ],
   },
   {
@@ -27,10 +27,10 @@ const DEFAULT_TABS = [
     description:
       "Join us for various speaker panels covering diverse topics in the field of technology.",
     items: [
-      { id: "panels-1", shortTitle: "Alumni Panel", caption: "Hear how UCI alumni launched their careers in tech.", image: "/images/offer/panels-1.jpg" },
-      { id: "panels-2", shortTitle: "Breaking Into Big Tech", caption: "Engineers share what it takes to land and grow at top companies.", image: "/images/offer/panels-2.jpg" },
-      { id: "panels-3", shortTitle: "Founders Fireside", caption: "Startup founders discuss building products and teams.", image: "/images/offer/panels-3.jpg" },
-      { id: "panels-4", shortTitle: "Women in Tech", caption: "Leaders talk leadership, growth, and community.", image: "/images/offer/panels-4.jpg" },
+      { id: "panels-1", shortTitle: "Diversifying Design & Tech", caption: "Hear how UCI alumni launched their careers in tech.", image: "/images/offer/panels-1.jpg" },
+      { id: "panels-2", shortTitle: "Tech Talk: Ideas to Impact", caption: "Engineers share what it takes to land and grow at top companies.", image: "/images/offer/panels-2.jpg" },
+      { id: "panels-3", shortTitle: "WICS x BiT Intern Panel", caption: "Startup founders discuss building products and teams.", image: "/images/offer/panels-3.jpg" },
+      { id: "panels-4", shortTitle: "Women in Tech Panel", caption: "Leaders talk leadership, growth, and community.", image: "/images/offer/panels-4.jpg" },
     ],
   },
   {
@@ -39,10 +39,10 @@ const DEFAULT_TABS = [
     description:
       "Participate in exclusive company tours to get a behind-the-scenes look at top tech companies.",
     items: [
-      { id: "tours-1", shortTitle: "Office Visit", caption: "Walk through the workspace and meet the teams.", image: "/images/offer/tours-1.jpg" },
-      { id: "tours-2", shortTitle: "Engineering Q&A", caption: "Ask engineers about their day-to-day work.", image: "/images/offer/tours-2.jpg" },
-      { id: "tours-3", shortTitle: "Product Demo Day", caption: "See how products are designed, built, and shipped.", image: "/images/offer/tours-3.jpg" },
-      { id: "tours-4", shortTitle: "Recruiter Meet & Greet", caption: "Learn about internships and new grad roles directly.", image: "/images/offer/tours-4.jpg" },
+      { id: "tours-1", shortTitle: "Obsidian Entertainment Tour", caption: "Walk through the workspace and meet the teams.", image: "/images/offer/tours-1.jpg" },
+      { id: "tours-2", shortTitle: "Netflix Office Tour", caption: "Ask engineers about their day-to-day work.", image: "/images/offer/tours-2.jpg" },
+      { id: "tours-3", shortTitle: "CoStar Group Office Tour", caption: "See how products are designed, built, and shipped.", image: "/images/offer/tours-3.jpg" },
+      { id: "tours-4", shortTitle: "Google Office Tour", caption: "Learn about internships and new grad roles directly.", image: "/images/offer/tours-4.jpg" },
     ],
   },
   {
@@ -51,10 +51,10 @@ const DEFAULT_TABS = [
     description:
       "Utilize our networking events to create and build connections with industry professionals and peers.",
     items: [
-      { id: "networking-1", shortTitle: "Industry Mixer", caption: "Meet professionals from a range of companies and roles.", image: "/images/offer/networking-1.jpg" },
-      { id: "networking-2", shortTitle: "Coffee Chats", caption: "Casual one-on-one conversations with mentors and peers.", image: "/images/offer/networking-2.jpg" },
-      { id: "networking-3", shortTitle: "Career Fair Prep", caption: "Practice your pitch before meeting recruiters.", image: "/images/offer/networking-3.jpg" },
-      { id: "networking-4", shortTitle: "Community Social", caption: "Connect with members in a relaxed, welcoming space.", image: "/images/offer/networking-4.jpg" },
+      { id: "networking-1", shortTitle: "AfroTech", caption: "Meet professionals from a range of companies and roles.", image: "/images/offer/networking-1.jpg" },
+      { id: "networking-2", shortTitle: "Networking Night", caption: "Casual one-on-one conversations with mentors and peers.", image: "/images/offer/networking-2.jpg" },
+      { id: "networking-3", shortTitle: "FAANG Networking Dinner", caption: "Practice your pitch before meeting recruiters.", image: "/images/offer/networking-3.jpg" },
+      { id: "networking-4", shortTitle: "Design Project Showcase", caption: "Connect with members in a relaxed, welcoming space.", image: "/images/offer/networking-4.jpg" },
     ],
   },
   {
@@ -63,9 +63,9 @@ const DEFAULT_TABS = [
     description:
       "Enhance your career in tech by building relevant skills, experience, and connections with us.",
     items: [
-      { id: "career-1", shortTitle: "Mentorship Program", caption: "Get paired with a professional in your field of interest.", image: "/images/offer/career-1.jpg" },
-      { id: "career-2", shortTitle: "Mock Interviews", caption: "Get real-time feedback before the real thing.", image: "/images/offer/career-2.jpg" },
-      { id: "career-3", shortTitle: "Project Teams", caption: "Build portfolio projects with fellow members.", image: "/images/offer/career-3.jpg" },
+      { id: "career-1", shortTitle: "Break the Code", caption: "Get paired with a professional in your field of interest.", image: "/images/offer/career-1.jpg" },
+      { id: "career-2", shortTitle: "UI / UX Guidance", caption: "Get real-time feedback before the real thing.", image: "/images/offer/career-2.jpg" },
+      { id: "career-3", shortTitle: "AI For Productivity", caption: "Build portfolio projects with fellow members.", image: "/images/offer/career-3.jpg" },
       { id: "career-4", shortTitle: "Internship Resources", caption: "Access curated listings, guides, and referrals.", image: "/images/offer/career-4.jpg" },
     ],
   },
