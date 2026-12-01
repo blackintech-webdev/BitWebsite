@@ -5,11 +5,13 @@ function Interested() {
   return (
     <section className="interested">
       <div className="interested-content">
-        <h2 className="interested-heading">Interested?</h2>
+        <h2 className="interested-heading">
+          Interested in joining or supporting us?
+        </h2>
 
-        {/* Note: Replace with reusable Button component once finalized. */}
+        {/* Note: Replace with reusable purple Button component once developed. */}
         <Link to="/get-involved" className="interested-button">
-          Get Involved
+          Let’s Connect
         </Link>
       </div>
     </section>
