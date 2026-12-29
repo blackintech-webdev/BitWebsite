@@ -40,8 +40,7 @@ const Hero = () => (
         src={logo}
         alt="BiT logo"
         sx={{
-          width: { xs: 180, md: 220
-           },
+          width: { xs: 180, md: 220 },
           height: "auto",
           mb: { xs: 3, md: 4 },
         }}
@@ -101,7 +100,15 @@ const Hero = () => (
           flexWrap: "wrap",
           justifyContent: "center",
           gap: 2.5,
-          "& .ui-btn": { textDecoration: "none" },
+          "& .ui-btn": {
+            textDecoration: "none",
+            "@media (max-width: 599.98px)": {
+              padding: "8px 16px",
+              fontSize: "13px",
+              lineHeight: "24px", // about 42px tall with the border
+              borderRadius: "12px",
+            },
+          },
         }}
       >
         <Button as={Link} to="/get-involved" color="white" variant="filled">
