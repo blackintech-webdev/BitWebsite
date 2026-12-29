@@ -110,3 +110,80 @@
   background: var(--color-navy);
   box-shadow: var(--shadow-base);
 }
+
+.ui-btn {
+  text-decoration: none;
+  transition:
+    background-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
+}
+
+/* only on devices that support hover */
+@media (hover: hover) {
+  .ui-btn:not(:disabled):hover {
+    transform: translateY(-2px);
+  }
+
+  .ui-btn--filled:not(:disabled):hover {
+    color: var(--btn-contrast);
+    background: color-mix(in srgb, var(--btn-color) 88%, var(--btn-contrast));
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  }
+
+  .ui-btn--outline:not(:disabled):hover,
+  .ui-btn--text:not(:disabled):hover {
+    color: var(--btn-color);
+    background: color-mix(in srgb, var(--btn-color) 12%, transparent);
+  }
+}
+
+.ui-btn:not(:disabled):active {
+  transform: translateY(0) scale(0.98);
+}
+
+.ui-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-btn:not(:disabled):hover,
+  .ui-btn:not(:disabled):active {
+    transform: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .ui-header-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+    max-width: 400px;
+    margin-inline: auto;
+  }
+
+  .ui-header-nav .ui-btn {
+    padding: 8px;
+    font-size: 13px;
+    line-height: 18px;
+    min-height: 44px; /* comfortable tap target */
+    border-radius: 12px;
+    white-space: normal; /* lets long labels wrap on very narrow screens */
+    text-align: center;
+  }
+
+  /* center an odd last item on its own row */
+  .ui-header-nav .ui-btn:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    padding-inline: 20px;
+  }
+
+  .section-headline {
+    font-size: 28px;
+    line-height: 1.25;
+  }
+}
