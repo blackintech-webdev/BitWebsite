@@ -82,7 +82,7 @@ export default function ResourceCarousel({ items = [], sx = {} }) {
   };
 
   const arrowSx = {
-    color: "common.white",
+    color: "#02153D",
     display: { xs: "none", sm: "inline-flex" }, // phones swipe instead
     "&.Mui-disabled": { color: "rgba(255,255,255,0.3)" },
   };
