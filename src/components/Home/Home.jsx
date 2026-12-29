@@ -26,36 +26,6 @@ function Home() {
 
       {/* Interested Section */}
       <Interested />
-
-      {/* CTA Section */}
-      <section className="cta">
-        <div className="cta-content">
-          <div className="cta-design-icon">
-            <i className="fas fa-users"></i>
-          </div>
-          <h1>
-            Who doesn't love opportunity? <br /> Let's keep in touch.
-          </h1>
-          <Link to="/get-involved" className="cta-button">
-            Join Us
-          </Link>
-        </div>
-      </section>
-
-      {/* About Section */}
-      <section className="about">
-        <div className="about-overlay"></div>
-        <div className="about-content">
-          <h2>Our Focus</h2>
-          <p>
-            We're focused on building a supportive community that fosters
-            growth, innovation, and connection for aspiring professionals.
-          </p>
-          <Link to="/about" className="about-button">
-            Learn more about us
-          </Link>
-        </div>
-      </section>
     </div>
   );
 }
