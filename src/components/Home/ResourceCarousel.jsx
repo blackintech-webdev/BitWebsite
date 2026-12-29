@@ -7,7 +7,7 @@ import ResourceCard from "../ResourceCard/ResourceCard";
 const GAP = { xs: "16px", xl: "36px" };
 
 const cardBasis = {
-  xs: "62%",
+  xs: "78%",
   sm: "calc((100% - 16px) / 2)",
   md: "calc((100% - 32px) / 3)",
   lg: "calc((100% - 48px) / 4)",
@@ -89,8 +89,10 @@ export default function ResourceCarousel({ items = [], sx = {} }) {
           ref={trackRef}
           onScroll={updateEdges}
           sx={{
-            display: "flex",
-            gap: GAP,
+            display: "grid",
+            gridAutoFlow: "column",
+            gridAutoColumns: cardBasis,
+            columnGap: GAP,
             flex: 1,
             minWidth: 0, // lets the track shrink instead of overflowing the page
             overflowX: "auto",
@@ -107,8 +109,7 @@ export default function ResourceCarousel({ items = [], sx = {} }) {
               description={item.caption ?? item.description}
               image={item.image}
               sx={{
-                flex: "0 0 var(--basis)",
-                "--basis": cardBasis,
+                width: "auto", // the grid column sets the width
                 scrollSnapAlign: "start",
               }}
             />
