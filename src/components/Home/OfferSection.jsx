@@ -70,7 +70,7 @@ const DEFAULT_TABS = [
         id: "panels-4",
         shortTitle: "Women in Tech Panel",
         caption:
-          "Learn about experiences in the tech industry from women leaders.",
+          "Learn of experiences in the tech industry from women leaders.",
         image: "/images/offer-section/panels-4.jpg",
       },
     ],

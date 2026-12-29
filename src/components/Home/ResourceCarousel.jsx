@@ -127,6 +127,7 @@ export default function ResourceCarousel({ items = [], sx = {} }) {
             scrollSnapType: "x mandatory",
             scrollbarWidth: "none",
             "&::-webkit-scrollbar": { display: "none" },
+            pb: "2px",
           }}
         >
           {displayItems.map((item) => {
