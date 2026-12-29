@@ -4,6 +4,7 @@
 :root {
   --color-navy: #02153d;
   --color-white: #ffffff;
+  --color-purple: #462b7f;
   --color-blue: #2a5c9b; /* estimated from the screenshot, confirm in Figma */
   --color-purple: #462b7f;
   --radius-md: 16px;
@@ -22,12 +23,14 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 7px 19px;
+  padding: 12px 24px;
+  gap: 10px;
+  flex-wrap: wrap;
   border: 1px solid transparent;
   border-radius: var(--radius-md);
   background: transparent;
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   line-height: 26px;
   letter-spacing: 0.02em;
