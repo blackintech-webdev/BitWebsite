@@ -8,10 +8,8 @@ const theme = createTheme({
     text: { primary: "#02153d" },
     background: { default: "#fcfcfc", paper: "#ffffff" },
     accent: {
-      slate: "#94a2bf",
-      teal: "#85c0ca",
-      lavender: "#c0b5d8",
-      mist: "#D2D9E8",
+      accent1: "#0497AF",
+      accent2: "#94A2BF"
     },
   },
   shape: { borderRadius: 8 },
